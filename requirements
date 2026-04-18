@@ -1,0 +1,24 @@
+# Data manipulation
+pandas==2.2.2
+numpy==1.26.4
+
+# Database connection
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+
+# Data quality & validation
+great-expectations==0.18.12
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Logging & utilities
+loguru==0.7.2
+
+# Optional (for API or data ingestion)
+requests==2.32.3
+
+# Development / CI
+pytest==8.2.2
+black==24.4.2
+flake8==7.0.0
